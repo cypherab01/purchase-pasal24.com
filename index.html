@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Pasal24.com is available for purchase. Contact the owner to make an offer.">
+  <title>Pasal24.com — Available for Purchase</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: rgba(20, 31, 49, .78);
+      --text: #f7f9fc;
+      --muted: #aab6c8;
+      --accent: #8ce0c0;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 15%, rgba(44, 125, 111, .22), transparent 38%),
+        radial-gradient(ellipse at 85% 80%, rgba(70, 94, 160, .2), transparent 38%), var(--bg);
+      display: grid; place-items: center; padding: 28px;
+    }
+    main { width: min(100%, 920px); }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 26px; }
+    .brand { font-size: 15px; letter-spacing: .14em; font-weight: 750; text-transform: uppercase; color: #d9e4f2; }
+    .status { border:1px solid rgba(140,224,192,.35); color:var(--accent); border-radius:999px; padding:8px 13px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+    .card {
+      position:relative; overflow:hidden; padding: clamp(30px, 7vw, 76px);
+      border:1px solid var(--line); border-radius:28px; background:var(--panel);
+      box-shadow: 0 30px 100px rgba(0,0,0,.32); backdrop-filter: blur(18px);
+    }
+    .card::after {
+      content:"24"; position:absolute; right:3%; bottom:-.28em; font-size:clamp(170px, 30vw, 330px);
+      font-weight:900; line-height:1; color:rgba(255,255,255,.025); pointer-events:none;
+    }
+    .eyebrow { color:var(--accent); font-size:13px; letter-spacing:.18em; text-transform:uppercase; font-weight:700; }
+    h1 { position:relative; z-index:1; margin:18px 0 16px; font-size:clamp(48px, 9vw, 88px); line-height:.98; letter-spacing:-.065em; }
+    h1 span { color:var(--accent); }
+    .intro { position:relative; z-index:1; max-width:590px; color:var(--muted); font-size:clamp(16px, 2vw, 19px); line-height:1.7; }
+    .divider { height:1px; background:var(--line); margin:34px 0 28px; }
+    .bottom { position:relative; z-index:1; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; }
+    .label { color:var(--muted); font-size:12px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
+    .domain { font-size:19px; font-weight:650; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    a.button { display:inline-flex; justify-content:center; align-items:center; gap:9px; min-height:50px; padding:0 19px; border-radius:12px; text-decoration:none; font-weight:700; font-size:14px; transition:transform .18s ease, background .18s ease; }
+    a.button:hover { transform:translateY(-2px); }
+    .primary { background:var(--accent); color:#092018; }
+    .secondary { border:1px solid var(--line); color:var(--text); background:rgba(255,255,255,.04); }
+    footer { color:#78869a; text-align:center; font-size:12px; margin-top:22px; }
+    @media (max-width:560px) {
+      body { padding:16px; }
+      .top { align-items:flex-start; }
+      .card { border-radius:20px; }
+      .bottom { align-items:flex-start; }
+      .actions { width:100%; }
+      a.button { flex:1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div class="brand">Premium domain</div>
+      <div class="status">Available for purchase</div>
+    </header>
+    <section class="card" aria-labelledby="headline">
+      <div class="eyebrow">A memorable name. A new opportunity.</div>
+      <h1 id="headline">Pasal<span>24</span>.com</h1>
+      <p class="intro">
+        Looking for a simple, memorable domain for your next online business?
+        <strong>Pasal24.com</strong> is available for purchase. Get in touch to discuss the price and transfer process.
+      </p>
+      <div class="divider"></div>
+      <div class="bottom">
+        <div>
+          <div class="label">Interested in this domain?</div>
+          <div class="domain">Make an offer</div>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="https://wa.me/9779847526298?text=Hello%2C%20I%27m%20interested%20in%20buying%20Pasal24.com." target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">
+            Contact on WhatsApp ↗
+          </a>
+          <a class="button secondary" href="mailto:aghimire074@gmail.com?subject=Inquiry%20about%20Pasal24.com">
+            Send an email ↗
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer>For genuine inquiries about Pasal24.com, please use either contact option above.</footer>
+  </main>
+</body>
+</html>
